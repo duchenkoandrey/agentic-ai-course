@@ -1,0 +1,7 @@
+/*
+!/.gitignore
+!/README.md
+!/Module_[0-9][0-9]/
+/Module_[0-9][0-9]/*
+!/Module_[0-9][0-9]/project_idea.md
+!/Module_01/DZ_01.pdf
