@@ -19,3 +19,7 @@
 Для повторного расчёта запустите Python 3 в папке Module_02 командой `python orders.py`. Скрипт перезапишет orders.csv и summary.csv с фиксированным начальным значением генератора 20261217.
 
 Для повторения опыта в папке Module_02/local установите `npm install node-llama-cpp@3.22.4`, сохраните [веса Qwen](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/main/qwen2.5-0.5b-instruct-q4_k_m.gguf) под именем qwen.gguf и запустите `node cat.mjs`. Файл cat.json обновится. В репозитории сохранены исходные ответы опыта.
+
+## Модуль 03 · Агенты, общая память и требования к продукту
+
+[Пять заданий](Module_03/homework.md) · [Обновлённая карточка](Module_03/project_idea.md) · [PRD и дорожная карта](Module_03/PRD.md)
