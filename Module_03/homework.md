@@ -1,3 +1,7 @@
+![Модуль 03](../design/03.svg)
+
+[← Все модули](../README.md)　 /　 [01](../Module_01/project_idea.md)　 ·　 [02](../Module_02/homework.md)　 ·　 **03**
+
 # Модуль 03 · От фотографии до утверждённого объявления
 
 Андрей · [Задание курса](https://github.com/sekachev/agentic_ai/blob/main/Module_03/homework.md) · [Карточка проекта](project_idea.md) · [Требования к продукту](PRD.md)
